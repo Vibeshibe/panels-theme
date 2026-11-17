@@ -1,5 +1,5 @@
 /* Graphite, brushed gunmetal, anodized olive and warm copper. */
-html[data-theme="dark"] .panels{--paper:#1e201f;--ink:#d8dad5;--line:#4b4d49;--orange:#d6a06c;background-color:#1e201f;background-image:radial-gradient(#91958e14 .7px,transparent .7px),linear-gradient(135deg,#232523,#1b1d1c 70%);background-size:6px 6px,100% 100%;color:#d8dad5}
+html[data-theme="dark"] .panels{--paper:#1e201f;--ink:#d8dad5;--line:#4b4d49;--orange:#d6a06c;background-color:#1e201f;background-image:radial-gradient(circle,#91958e33 1px,transparent 1.4px),linear-gradient(135deg,#232523,#1b1d1c 70%);background-size:24px 24px,100% 100%;color:#d8dad5}
 html[data-theme="dark"] .panels ::selection{background:#a46d3f;color:#fff3da}
 html[data-theme="dark"] .panels a:focus-visible,html[data-theme="dark"] .panels button:focus-visible{outline-color:#dea16b}
 html[data-theme="dark"] .panels .workshop-header{border-color:#4a4d48}
