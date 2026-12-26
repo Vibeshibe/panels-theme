@@ -1,1 +1,1 @@
-<a class="project-visit" href="{{ .Get "href" }}">{{ .Inner | markdownify }} ↗</a>
+<a class="project-visit" href="{{ .Get "href" }}"><span>{{ .Inner | markdownify }}</span>{{ partial "arrow.html" "up-right" }}</a>

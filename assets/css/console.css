@@ -145,8 +145,8 @@
 .panels .quick-links-panel .profile-title h2 { font-size:31px; letter-spacing:.1px; line-height:1; margin-top:13px; }
 .panels .quick-links-panel .profile-description { font-size:12px; line-height:1.8; margin-top:16px; }
 .panels .quick-links-panel .profile-status { font-size:8px; line-height:1.6; letter-spacing:.2px; }
-.quick-links { display:grid; gap:10px; margin-top:20px; }
-.quick-links>a { display:flex; gap:10px; align-items:center; justify-content:space-between; padding:12px; background:#563422; color:#fff0dc; border:1px solid #743a1d; border-bottom:3px solid #71391f; border-radius:2px; box-shadow:inset 0 1px 0 #a06a43,0 2px 0 #c4501b; }
+.quick-links { display:grid; grid-template-columns:minmax(0,1fr); gap:10px; margin-top:20px; }
+.quick-links>a { display:flex; gap:10px; align-items:center; justify-content:space-between; overflow-wrap:anywhere; padding:12px; background:#563422; color:#fff0dc; border:1px solid #743a1d; border-bottom:3px solid #71391f; border-radius:2px; box-shadow:inset 0 1px 0 #a06a43,0 2px 0 #c4501b; }
 .quick-links strong { display:block; font:500 21px/1.1 'Barlow Condensed',sans-serif; letter-spacing:.4px; }
 .quick-links small { display:block; margin-top:6px; font-size:10px; line-height:1.5; color:#f2c8a4; }
 .quick-links b { font-weight:400; font-size:20px; }
@@ -235,7 +235,7 @@ html[data-theme="dark"] .panels .interest-strip>i, html[data-theme="dark"] .pane
   .panels .quick-links-panel { display:block; padding:36px 20px 22px; }
   .panels .quick-links-panel .profile-title h2 { font-size:34px; }
   .panels .quick-links-panel .profile-description { max-width:300px; }
-  .quick-links { grid-template-columns:1fr 1fr; gap:10px; margin-top:16px; }
+  .quick-links { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:16px; }
   .quick-links>a { padding:12px 10px; gap:7px; }
   .quick-links strong { font-size:21px; }
   .quick-links small { font-size:10px; }

@@ -14,17 +14,17 @@
         {{ if $button.children }}
           {{ if $button.url }}{{ errorf "console.buttons entry %q must use either url or children, not both" $name }}{{ end }}
           <details class="socket-dropdown" data-header-dropdown>
-            <summary class="socket-key"><span class="socket-label">{{ $name }}</span><span class="socket-indicator" aria-hidden="true">⌄</span></summary>
+            <summary class="socket-key"><span class="socket-label">{{ $name }}</span><span class="socket-indicator" aria-hidden="true">{{ partial "arrow.html" "down" }}</span></summary>
             <div class="socket-dropdown-panel" id="header-socket-menu-{{ $slot }}">
               {{ range $child := $button.children }}
                 {{ if or (not $child.name) (not $child.url) }}{{ errorf "Dropdown %q requires a name and url for each child" $name }}{{ end }}
-                <a href="{{ $child.url | relURL }}"{{ if strings.HasPrefix $child.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $child.name }}<span aria-hidden="true">↗</span></a>
+                <a href="{{ $child.url | relURL }}"{{ if strings.HasPrefix $child.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $child.name }}<span aria-hidden="true">{{ partial "arrow.html" "up-right" }}</span></a>
               {{ end }}
             </div>
           </details>
         {{ else }}
           {{ if not $button.url }}{{ errorf "console.buttons entry %q requires url or children" $name }}{{ end }}
-          <a class="socket-key" href="{{ $button.url | relURL }}"{{ if strings.HasPrefix $button.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}><span class="socket-label">{{ $name }}</span><span class="socket-indicator" aria-hidden="true">↗</span></a>
+          <a class="socket-key" href="{{ $button.url | relURL }}"{{ if strings.HasPrefix $button.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}><span class="socket-label">{{ $name }}</span><span class="socket-indicator" aria-hidden="true">{{ partial "arrow.html" "up-right" }}</span></a>
         {{ end }}
       </div>
     {{ else }}

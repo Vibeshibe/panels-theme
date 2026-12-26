@@ -15,7 +15,7 @@
     <div class="deck-grille" aria-hidden="true"><i></i><i></i><i></i></div>
     {{ partial "header-sockets.html" . }}
     {{ partial "appearance-control.html" . }}
-    {{ with site.Menus.main }}<nav class="rail-utilities" aria-label="Other destinations">{{ range . }}{{ if and .URL (not .HasChildren) }}<a href="{{ .URL | relURL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }} <span aria-hidden="true">↗</span></a>{{ end }}{{ end }}</nav>{{ end }}
+    {{ with site.Menus.main }}<nav class="rail-utilities" aria-label="Other destinations">{{ range . }}{{ if and .URL (not .HasChildren) }}<a href="{{ .URL | relURL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }} <span aria-hidden="true">{{ partial "arrow.html" "up-right" }}</span></a>{{ end }}{{ end }}</nav>{{ end }}
   </div>
   <span class="rail-bolt mounting-bolt" aria-hidden="true"></span><span class="rail-bolt rail-bolt-end mounting-bolt" aria-hidden="true"></span>
 </div>
